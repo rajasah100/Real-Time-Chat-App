@@ -2,7 +2,7 @@ import { useState } from "react"
 import { useAuthStore } from "../store/useAuthStore";
 import { Link } from "react-router"
 
-import { LoaderIcon, MailIcon, MessageCircleIcon, UserIcon } from "lucide-react"
+import { LoaderIcon, LockIcon, MailIcon, MessageCircleIcon, UserIcon } from "lucide-react"
 import BorderAnimatedContainer from "../components/BorderAnimatedContainer"
 
 
@@ -68,7 +68,7 @@ function SignUpPage() {
                   <div>
                     <label className="auth-input-label">Password</label>
                     <div className="relative">
-                      <MailIcon className="auth-input-icon" />
+                      <LockIcon className="auth-input-icon" />
 
                       <input
                         type="password"
