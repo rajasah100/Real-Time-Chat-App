@@ -1,3 +1,94 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+@property --border-angle {
+  inherits: false;
+  initial-value: 0deg;
+  syntax: "<angle>";
+}
+
+.input {
+  width: 100%;
+  background-color: rgb(30 41 59 / 0.5);
+  border: 1px solid rgb(51 65 85);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem 0.5rem 2.5rem;
+  color: rgb(226 232 240);
+}
+
+.input::placeholder {
+  color: rgb(148 163 184);
+}
+
+.input:focus {
+  outline: none;
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgb(6 182 212);
+}
+
+.auth-input-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: rgb(148 163 184);
+}
+
+.auth-input-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: rgb(203 213 225);
+}
+
+.auth-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  background-color: rgb(6 182 212 / 0.2);
+  color: rgb(103 232 249);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+
+.auth-btn {
+  width: 100%;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  background-color: rgb(6 182 212);
+  color: white;
+  font-weight: 500;
+}
+
+.auth-btn:hover {
+  background-color: rgb(8 145 178);
+}
+
+.auth-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(6 182 212);
+}
+
+.auth-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background-color: rgb(6 182 212 / 0.1);
+  color: rgb(34 211 238);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: color 150ms;
+}
+
+.auth-link:hover {
+  color: rgb(6 182 212);
+}
